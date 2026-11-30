@@ -390,7 +390,7 @@ export function PolicyTab({ data }) {
   const groups = [...new Set((data.policy || []).map((r) => r.category))];
   return (
     <div className="flex flex-col gap-4">
-      <p className="text-small text-default-500">2026-10-27 웹 조사 기준. "미확인"은 출처끼리 수치가 엇갈리거나 원문을 못 찾은 항목이라 계약 전 은행·청약홈에서 꼭 확인하세요.</p>
+      <p className="text-small text-default-500">2026-11-30 웹 조사 기준 (항목별 날짜 참고). "미확인"은 출처끼리 수치가 엇갈리거나 원문을 못 찾은 항목이라 계약 전 은행·청약홈에서 꼭 확인하세요.</p>
       {!data.policy ? <Loading h={400} /> : groups.map((g) => (
         <Box key={g} title={g}>
           <div className="flex flex-col divide-y divide-default-100">
