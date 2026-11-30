@@ -1,6 +1,7 @@
 // Shared pieces for the static, server-rendered pages (구별 시세, 예산별 동네, 시장, 청약, 가이드 …): plain HTML that
 // search crawlers read without running the app, laid out as cards, big numbers and bars so people skim instead of read.
 // Numbers always come from public/data at build time. Long tables sit in <details>: folded for people, still in the HTML.
+import SiteStory from "../src/SiteStory.jsx";
 
 export const asOf = (d) => String(d || "").replace(/^(\d{4})-(\d{2})-(\d{2})$/, (_, y, mo, dd) => `${y}년 ${+mo}월 ${+dd}일`);
 export const ym = (m) => String(m || "").replace(/^(\d{4})-(\d{2})$/, (_, y, mo) => `${y}년 ${+mo}월`);
@@ -161,6 +162,7 @@ export function SiteFooter() {
           </a>
         ))}
       </nav>
+      <SiteStory />
       <p className="break-keep">
         자료: 국토교통부 실거래가 공개시스템(공공데이터포털), 공동주택관리정보시스템(K-apt), 한국부동산원 청약홈, 서울 열린데이터광장, 한국은행 ECOS 등 공공데이터.
         신고 기한(계약 후 30일) 때문에 최근 달은 거래가 덜 잡힙니다. 계산은 단순화한 추정이며 투자·대출 조언이 아닙니다.

@@ -15,6 +15,7 @@ import { installExternalLinks } from "./TossLinks.js";
 import { LoanTab, PlanTab, PolicyTab } from "./Tabs.jsx";
 import TierRank from "./TierRank.jsx";
 import { SOURCES } from "./sources.js";
+import SiteStory from "./SiteStory.jsx";
 import QuickStart, { FirstResult } from "./QuickStart.jsx";
 import { budgetsFrom, DEFAULT_WORK, derive, fmt, focusRegion, track, HOUSEHOLDS, householdOf, pendingFocus, workState, useData, useProfile, useWatch, won } from "./lib.js";
 
@@ -153,6 +154,7 @@ export default function App() {
         ))}
       </Tabs>
 
+      <SiteStory />
       <footer className="flex flex-col gap-1.5 text-tiny leading-relaxed text-default-400">
         <p>예산은 내 조건(이 브라우저에만 저장)과 최신 주담대 금리, 스트레스 금리 3%p, 30년 상환으로 계산한 추정이며 투자 조언이 아닙니다. 통근 시간은 직선거리로 낸 대략값입니다.</p>
         {process.env.NEXT_PUBLIC_TOSS !== "1" && <p><a href="tiers/" className="underline">급지 순위</a> · <a href="gu/" className="underline">구별 시세</a> · <a href="budget/" className="underline">예산별 동네</a> · <a href="market/" className="underline">이번 달 시장</a> · <a href="cheongyak/" className="underline">청약 일정</a> · <a href="redev/" className="underline">재건축</a> · <a href="guide/" className="underline">가이드</a> · <a href="about/" className="underline">사이트 소개</a> · <a href="privacy/" className="underline">개인정보처리방침</a>{FEEDBACK_URL && <> · <Feedback compact /></>} · 광고는 Google AdSense가 쿠키를 사용해 게재합니다.</p>}
