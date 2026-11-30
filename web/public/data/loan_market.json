@@ -4,7 +4,7 @@
 {"id":"r3","group":"금리","label":"코픽스 (신규취급액)","value":"3.62%","date":"2026-10","note":"전월 대비 +0.19%p, 2024년 2월 이후 최고","source":"https://www.hankooki.com/news/articleView.html?idxno=348630"},
 {"id":"r4","group":"금리","label":"한국은행 기준금리","value":"3.25%","date":"2026-11-26 인상","note":"10월 동결 후 0.25%p 인상, 약 2년 만에 최고. 추가 인상 전망도 있음","source":"https://www.fntimes.com/html/view.php?ud=202611261110132637179ad43907_18"},
 {"id":"r5","group":"금리","label":"보금자리론 (아낌e)","value":"5.00~5.30%","date":"2026-11-09 인상","note":"0.10%p 인상(올해 6번째, 연간 +1.35%p). 우대 적용 시 최저 4.0%. 12월 금리는 아직 발표 전","source":"https://www.ajunews.com/view/20261102164854180"},
-{"id":"r6","group":"금리","label":"디딘돌 대출","value":"2.85~4.15%","date":"2026-10 열람","note":"서울은 5억 이하 주택만 대상이라 활용이 어려움","source":"https://nhuf.molit.go.kr/FP/FP05/FP0503/FP05030101.jsp"},
+{"id":"r6","group":"금리","label":"디딤돌 대출","value":"2.85~4.15%","date":"2026-10 열람","note":"서울은 5억 이하 주택만 대상이라 활용이 어려움","source":"https://nhuf.molit.go.kr/FP/FP05/FP0503/FP05030101.jsp"},
 {"id":"b1","group":"대출 규모","label":"차주 1명당 신규 주담대 (전국)","value":"2억 829만원","date":"2026년 2분기","note":"1분기보다 2,110만원 감소 (대출 규제 영향). 20대 평균 2억 3,217만원","source":"https://supple.kr/news/cmt83oom5007ci0e28fqwb32m"},
 {"id":"b2","group":"대출 규모","label":"서울 집 살 때 대출로 낸 비중","value":"23.6%","date":"2026년 1~4월","note":"거래대금 36조 중 대출 8.65조. 나머지는 기존 집 판 돈 32.9%, 예금 17.1%","source":"https://v.daum.net/v/20260627140148310"},
 {"id":"b3","group":"대출 규모","label":"신규 주담대 중 30대 비중","value":"43.7%","date":"2026년 2분기","note":"집 사는 대출의 가장 큰 손은 30대","source":"https://supple.kr/news/cmt83oom5007ci0e28fqwb32m"},
