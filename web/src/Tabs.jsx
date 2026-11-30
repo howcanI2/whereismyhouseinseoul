@@ -234,7 +234,7 @@ export function LoanTab({ data }) {
         )}
       </Box>
       <div className="grid gap-4 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
-        <Box title="주담대 금리 흐름" sub="예금은행 신규취급액 가중평균 (한국은행). 기준금리가 7·8월 연속 올라 주담대도 2022년 말 이후 최고입니다.">
+        <Box title="주담대 금리 흐름" sub="예금은행 신규취급액 가중평균 (한국은행). 기준금리가 7·8월에 이어 11월(3.25%)에도 올라 주담대도 2022년 말 이후 최고입니다.">
           {!data.rates ? <Loading h={280} /> : (
             <div className="h-[280px]">
               <ResponsiveContainer>
