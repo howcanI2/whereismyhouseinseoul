@@ -6,6 +6,7 @@ import { needFor, shareBelow } from "../../../src/money.js";
 import { rateNow, tiersNow } from "../../_data.js";
 import { asOf, Bars, Cards, Cta, Fold, Note, Page, Section, Table, TierBadge } from "../../_ui.jsx";
 import { BUDGETS, budgetOf } from "../amounts.js";
+import BudgetCalc from "../../../src/BudgetCalc.jsx";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => BUDGETS.map((b) => ({ slug: b.slug }));
@@ -50,14 +51,9 @@ export default function BudgetPage({ params }) {
         ))}
       </div>
 
-      {/* search visitors land here and leave within seconds: offer the personal calculation before the lists */}
-      <a href={`/?from=budget-${b.slug}`} className="flex items-center justify-between gap-3 rounded-large border border-primary-200 bg-primary-50 px-4 py-3 hover:border-primary-400">
-        <span className="flex min-w-0 flex-col gap-0.5">
-          <span className="break-keep font-semibold text-default-800">내 소득·모은 돈으로 다시 계산하기</span>
-          <span className="break-keep text-tiny text-default-500">이 페이지는 {b.label} 기준이에요. 내 조건을 넣으면 나에게 맞는 예산과 동네를 지도에서 바로 보여 줘요.</span>
-        </span>
-        <span className="shrink-0 rounded-full bg-primary px-3 py-1.5 text-small font-semibold text-primary-foreground">계산하기 →</span>
-      </a>
+      {/* search visitors land here and leave within seconds: answer "what about my money?" in place, before the lists */}
+      <BudgetCalc page={{ v: b.v, label: b.label, slug: b.slug }} rate={{ pct: rate.pct, month: rate.month }}
+        rows={[...rows].sort((a, c) => (c.ppp || 0) - (a.ppp || 0)).map((r) => [r.name, r.gu, slugOf(r.gu), r.m84 || null, r.m59 || null])} />
 
       {fit84.length > 0 ? (
         <Section icon="🏘" title="84㎡로 닿는 동네" desc="평당가가 높은(입지가 좋은) 동네부터. 누르면 그 구의 시세를 볼 수 있어요.">
