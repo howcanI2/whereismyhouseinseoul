@@ -1,6 +1,7 @@
 // /about/: who runs the site, what it is for, how the numbers are made, and how to get in touch.
 import { SOURCES } from "../../src/sources.js";
 import { SiteFooter } from "../_ui.jsx";
+import { BLOG_URL, monthsInSeoul } from "../../src/SiteStory.jsx";
 
 export const metadata = {
   title: "사이트 소개 · 서울 내집마련 전략판",
@@ -27,6 +28,11 @@ export default function About() {
         <p>집을 알아볼 때 가장 먼저 드는 질문은 &ldquo;내 돈으로 어디까지 살 수 있지?&rdquo;입니다. 그런데 대부분의 부동산 서비스는 시세에서 출발해서, 내 소득·모은 돈·대출 규제를 직접 계산해 맞춰 봐야 합니다.</p>
         <p>서울 내집마련 전략판은 반대로 <b>내 예산에서 출발합니다.</b> 소득과 모은 돈을 넣으면 지금, 그리고 몇 년 뒤에 살 수 있는 최대 가격을 계산하고, 그 예산으로 닿는 서울의 동네와 단지를 실제 거래 가격으로 보여 줍니다.</p>
         <p>집을 처음 사려는 사람이 직접 쓰려고 만들기 시작한 도구이며, 개인이 만들고 운영하는 무료 서비스입니다.</p>
+      </Section>
+
+      <Section title="만든 사람">
+        <p>서울 상경 {monthsInSeoul()}개월차, 5년차 직장인입니다. 2026년 4월 회사 발령으로 서울에 올라와 살 곳을 알아보다가 서울 집값에 깜짝 놀랐고, 입사 동기들도 신혼집 때문에 같은 고민을 하고 있었습니다. 지금은 저도 내 집 마련을 위해 돈을 모으는 중이에요.</p>
+        <p>만드는 과정과 제 돈으로 직접 계산해 본 이야기는 <a href={BLOG_URL} target="_blank" rel="noopener noreferrer" className="text-primary underline">네이버 블로그</a>에 올리고 있습니다.</p>
       </Section>
 
       <Section title="무엇을 볼 수 있나요">

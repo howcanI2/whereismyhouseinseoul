@@ -1,7 +1,7 @@
 // Shared pieces for the static, server-rendered pages (구별 시세, 예산별 동네, 시장, 청약, 가이드 …): plain HTML that
 // search crawlers read without running the app, laid out as cards, big numbers and bars so people skim instead of read.
 // Numbers always come from public/data at build time. Long tables sit in <details>: folded for people, still in the HTML.
-import SiteStory from "../src/SiteStory.jsx";
+import SiteStory, { MakerLine } from "../src/SiteStory.jsx";
 
 export const asOf = (d) => String(d || "").replace(/^(\d{4})-(\d{2})-(\d{2})$/, (_, y, mo, dd) => `${y}년 ${+mo}월 ${+dd}일`);
 export const ym = (m) => String(m || "").replace(/^(\d{4})-(\d{2})$/, (_, y, mo) => `${y}년 ${+mo}월`);
@@ -18,6 +18,7 @@ export const Page = ({ crumbs = [], icon, title, sub, lead, stats, children, wid
       <a href="/" className="font-medium text-primary">서울 내집마련 전략판</a>
       {crumbs.map(([href, label]) => <span key={label}>› {href ? <a href={href} className="text-primary">{label}</a> : label}</span>)}
     </nav>
+    <MakerLine />
     <header className="flex flex-col gap-3 rounded-large bg-gradient-to-br from-primary-50 to-content1 p-5 shadow-small">
       <div className="flex items-start gap-3">
         {icon && <span className="text-3xl leading-none" aria-hidden="true">{icon}</span>}
