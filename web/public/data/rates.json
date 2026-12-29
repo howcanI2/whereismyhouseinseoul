@@ -182,5 +182,13 @@
 "variable_pct": 4.9,
 "household_pct": 5.02,
 "base_pct": 3.0
+},
+{
+"month": "2026-11",
+"mortgage_pct": 4.96,
+"fixed_pct": 5.01,
+"variable_pct": 4.91,
+"household_pct": 5.11,
+"base_pct": 3.25
 }
 ]
