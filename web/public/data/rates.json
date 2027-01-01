@@ -1,13 +1,5 @@
 [
 {
-"month": "2024-12",
-"mortgage_pct": 4.25,
-"fixed_pct": 4.23,
-"variable_pct": 4.32,
-"household_pct": 4.72,
-"base_pct": 3.0
-},
-{
 "month": "2025-01",
 "mortgage_pct": 4.27,
 "fixed_pct": 4.26,
